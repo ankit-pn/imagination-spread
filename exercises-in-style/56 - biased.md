@@ -1,0 +1,10 @@
+# Biased
+
+## ![Images](images/img056.jpg)**_iased_**
+After an inordinate delay the bus at last turned the corner and pulled up alongside the pavement. A few people got off, a few others got on. I was among the latter. I got shoved on to the platform, the conductor vehemently pulled a noise-plug and the vehicle started off again. While I was engaged in tearing out of a little book the number of tickets that the man with the little box was about to obliterate on his stomach, I started to inspect my neighbours. Nothing but males around me. No women. A disinterested look, then. I soon discovered the cream of this surrounding mud: a boy of about twenty who wore a little head on a long neck and a large hat on his little head and a pretty little plait round his large hat.
+What a ghastly type, I said to myself.
+He wasn’t only a ghastly type, he was a quarrelsome one as well. He worked himself up into a state of indignation and accused a perfectly ordinary citizen of laminating his feet every time a passenger went by getting on or off. The other fellow looked at him severely, trying to find an aggressive retort in the ready-made repertory that he no doubt lugged around with him through the varying circumstances of Life, but he was somewhat out of his depth that day. As for the young man, he was afraid he was going to get his face slapped, so he took advantage of the sudden liberation of a seat by precipitating himself upon it and sitting on it.
+I got off before he did and couldn’t continue to observe his behaviour. I was deciding to condemn him to oblivion when, two hours later, me in the bus, him on the pavement, I saw him in the Cour de Rome, looking just as deplorable.
+He was walking up and down in the company of a friend who must have been his arbiter of elegance and who was advising him, with dandyesque pedantry, to reduce the space between the lapels of his overcoat by having a supplementary button united to it.
+What a ghastly type, I said to myself.
+Then the two of us, my bus and I, continued on our way.

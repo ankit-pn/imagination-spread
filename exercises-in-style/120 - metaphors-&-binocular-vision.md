@@ -1,0 +1,4 @@
+# Metaphors & binocular vision
+
+At the center of and in the heart of the day and light, thrown and [blank] into the heap and [blank] of wandering and traveling fish and sardines of a beetle and insect with a large and round back and a white shell and a [blank] shiny and [blank] and [blank] a chicken and cockerel with a great and long neck, featherless and skinny, chewed out and spewed forth suddenly and all of a sudden [blank] and his language and speech was unleeched [sic] and let loose into the air and space, humid and wet from the remonstrance and rebuff. Then, drawn and attracted to a spot and a seat that was empty and free, the chicken and cockerel rushed and ran over to it.
+In a dreary and drab Parisian and urban desert and Sahara I saw again and came across the same day and afternoon, being made to blow his nose clear of and expectorate the arrogance and pretentious vanity by an ordinary-looking and specified button [end of ms.]

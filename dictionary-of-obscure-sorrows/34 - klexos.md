@@ -1,0 +1,22 @@
+# Klexos
+
+_the art of dwelling on the past_
+Your life is written in indelible ink. There’s no going back to erase the past, tweak your mistakes, or fill in missed opportunities. When the moment’s over, your fate is sealed. But if you look closer, the ink never really dries on any of your experiences. They can change their meaning the longer you look at them.
+It’s often said that there’s nothing to be gained in looking backward. But there are ways of thinking about the past that aren’t just nostalgia or regret; a kind of questioning that can allow fresh context to trickle in over the years, slowly filling out the picture like an inkblot painting, right there in front of you.
+You can watch as a hero shrinks into someone deeply troubled, while a villain might begin to seem utterly relatable. A few peripheral characters might turn out to have been central to your story all along. A golden age can take on a darker edge, exposing cracks in a relationship you once thought was perfect. A wasted year can turn out to have been a shrewd investment, vital to your eventual success. The end of the world can be bargained down to a pivot point to something better. And a glancing wound from years ago might still be bleeding under the surface, having hurt you in ways that affect your entire life.
+Time can even change your image of who you are. You may turn out to have been lucky when you thought you were cursed, cringeworthy when you thought you were cool, flawed when you thought you were quirky, cared for when you thought you were alone.
+Maybe it’s not so bad to dwell on the past, as long as it brings you closer to the truth. If nothing else, it’s a way to push back against the oversimplification of time. Trying to keep a memory alive, as something more than just a caricature of itself.
+Maybe we should think of memory itself as an art form, in which the real work begins as soon as the paint hits the canvas. And a work of art is never finished, only abandoned.
+From _klecksography_ , which is the art of making images from inkblots, famously used in Rorschach psychoanalytic tests. Interpreting their ambiguity is thought to illuminate the subconscious of the patient. Pronounced “ _kleks_ -ohs.”
+anchorage
+_n._ the desire to hold on to time as it passes, like trying to keep your grip on a rock in the middle of a river, feeling the weight of the current against your chest while your elders float on downstream, calling over the roar of the rapids, _“Just let go—it’s okay—let go.”_
+From _anchorage_ , a port at which ships may anchor. Pronounced “ _ang_ -ker-ij.”
+daguerreologue
+_n._ an imaginary conversation with an old photo of yourself, in which you might offer them a word of advice—to banish your worries, soak it all in, or shape up before it’s too late—or maybe just ask them if they thought you had done justice to the life they built for you.
+From _daguerreotype_ , a form of early portrait photography + _dialogue_. Pronounced “duh-_gair_ -uh-lawg.”
+kerisl
+_n_. the sorrow of imagining the wealth of knowledge forever lost to history—knowing we’ll never hear the language of the Etruscans, the battle cry of the Sea Peoples, or the burial chants of the Neanderthals; that we’ll never read any more than a fragment of the works of Blake, Sappho, Aristotle, or Jesus; or enjoy the untold treasures of so many burned libraries and forgotten oral traditions and unrecorded songs—any of which might have made up the cornerstone of the canon, that we’d all be able to quote by heart and couldn’t imagine living without.
+A contraction of _Kergeulen Islands_. Roughly equidistant between Australia, Antarctica, and Madagascar, they are the only visible remnant of the Kergeulen microcontinent, which was submerged some twenty million years ago. Three times the size of Japan, it was once covered in dense conifer forests, with peaks reaching 2,000 meters above sea level, populated with strange and nameless fauna that must have called it home, before all traces were lost beneath the waves. Pronounced “ _kair_ -ahyl.”
+mithenness
+_n_. the unsettling awareness that the rest of the world happily carries on in your absence, that although things only ever seem to change when you check back in for an update, they’re unwilling to wait for you, and undergo massive shifts while your back is turned—your mother getting older, your old friends becoming different people, your hometown losing some of the hallmarks that made it feel like home.
+Middle English _mithen_ , to be hidden away. Pronounced “ _mith_ -uhn-nis.”

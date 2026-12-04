@@ -1,0 +1,56 @@
+# Braiding Sweetgrass
+
+Robin Wall Kimmerer
+
+## Contents
+
+1. [Title page](<01 - title-page.md>)
+2. [Copyright](<02 - copyright.md>)
+3. [Dedication](<03 - dedication.md>)
+4. [Contents](<04 - contents.md>)
+5. [Preface](<05 - preface.md>)
+6. [Planting Sweetgrass](<06 - planting-sweetgrass.md>)
+7. [Skywoman Falling](<07 - skywoman-falling.md>)
+8. [The Council of Pecans](<08 - the-council-of-pecans.md>)
+9. [The Gift of Strawberries](<09 - the-gift-of-strawberries.md>)
+10. [An Offering](<10 - an-offering.md>)
+11. [Asters and Goldenrod](<11 - asters-and-goldenrod.md>)
+12. [Learning the Grammar of Animacy](<12 - learning-the-grammar-of-animacy.md>)
+13. [Tending Sweetgrass](<13 - tending-sweetgrass.md>)
+14. [Maple Sugar Moon](<14 - maple-sugar-moon.md>)
+15. [Witch Hazel](<15 - witch-hazel.md>)
+16. [A Mother's Work](<16 - a-mother's-work.md>)
+17. [The Consolation of Water Lilies](<17 - the-consolation-of-water-lilies.md>)
+18. [Allegiance to Gratitude](<18 - allegiance-to-gratitude.md>)
+19. [Picking Sweetgrass](<19 - picking-sweetgrass.md>)
+20. [Epiphany in the Beans](<20 - epiphany-in-the-beans.md>)
+21. [The Three Sisters](<21 - the-three-sisters.md>)
+22. [Wisgaak Gok penagen: A Black Ash Basket](<22 - wisgaak-gok-penagen-a-black-ash-basket.md>)
+23. [Mishkos Kenomagwen: The Teachings of Grass](<23 - mishkos-kenomagwen-the-teachings-of-grass.md>)
+24. [Maple Nation: A Citizenship Guide](<24 - maple-nation-a-citizenship-guide.md>)
+25. [The Honorable Harvest](<25 - the-honorable-harvest.md>)
+26. [Braiding Sweetgrass](<26 - braiding-sweetgrass.md>)
+27. [In the Footsteps of Nanabozho](<27 - in-the-footsteps-of-nanabozho.md>)
+28. [The Sound of Silverbells](<28 - the-sound-of-silverbells.md>)
+29. [Sitting in a Circle](<29 - sitting-in-a-circle.md>)
+30. [Burning Cascade Head](<30 - burning-cascade-head.md>)
+31. [Putting Down Roots](<31 - putting-down-roots.md>)
+32. [Umbilicaria: The Belly Button of the World](<32 - umbilicaria-the-belly-button-of-the-world.md>)
+33. [Old-Growth Children](<33 - old-growth-children.md>)
+34. [Witness to the Rain](<34 - witness-to-the-rain.md>)
+35. [Burning Sweetgrass](<35 - burning-sweetgrass.md>)
+36. [Windigo Footprints](<36 - windigo-footprints.md>)
+37. [The Sacred and the Superfund](<37 - the-sacred-and-the-superfund.md>)
+38. [People of Corn, People of Light](<38 - people-of-corn,-people-of-light.md>)
+39. [Collateral Damage](<39 - collateral-damage.md>)
+40. [Shkitagen: People of the Seventh Fire](<40 - shkitagen-people-of-the-seventh-fire.md>)
+41. [Defeating Windigo](<41 - defeating-windigo.md>)
+42. [Epilogue: Returning the Gift](<42 - epilogue-returning-the-gift.md>)
+43. [Notes](<43 - notes.md>)
+44. [Sources](<44 - sources.md>)
+45. [Acknowledgments](<45 - acknowledgments.md>)
+46. [About the Author](<46 - about-the-author.md>)
+
+---
+
+Converted from an EPUB edition for personal reading.

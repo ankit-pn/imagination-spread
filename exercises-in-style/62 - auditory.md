@@ -1,0 +1,5 @@
+# Auditory
+
+## ![Images](images/img062.jpg)**_uditory_**
+Quacking and letting off, the S came rasping to a halt alongside the silent pavement. The sun’s trombone flattened the midday note. The pedestrians, bawling bagpipes, shouted out their numbers. Some went up a semitone, which sufficed to carry them off towards the Porte Champerret with its chanting arcades. Among the panting élite was a clarinet tube to whom the untowardness of the times had given human form, and the perversity of a hatmaker had given to wear on the coconut an instrument which resembled a guitar that might perhaps have plaited its strings together to make a girdle. Suddenly in the middle of some minor arrangements between enterprising passengers and consenting passengeresses and of bleating tremolos from the covetous conductor, a ludicrous cacophony broke out in which the fury of the double bass was blended with the irritation of the trumpet and the jitters of the bassoon.
+Then, after sigh, silence, pause and double pause, there rang forth the triumphant melody of a button in the process of going up an octave.

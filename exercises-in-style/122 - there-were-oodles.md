@@ -1,0 +1,5 @@
+# "There were oodles..."
+
+“There were oodles …” 
+There were oodles of people waiting for the bus. It was horrid! Dreadful! Odious! And I, who would so like to have my own little Cadillac with my own little chauffeur… At last… There’s the 84 pulling up… I want to get on… They squeeze against me… All of these men… I hesitate, I’m sure you must understand… But all the same… So there I am on the platform, and what do I see? A dashing young man, with the neck of a swan and a cute little hat with a plaited cord around it… The poor dear… Some big meanies are stepping on his feet. He got angry, he was a sensitive lad. A big brute said some nasty things to him. So he went and sat down. No point fighting when you’re beautiful.
+Two hours later, I’m going past the gare Saint-Lazare, and who do I see? My dashing young man, showing his waisted raglan to another dashing young man in order to ask him his opinion on the lapels. A little too revealing. To console him, the other dashing young man was patting him on the back.

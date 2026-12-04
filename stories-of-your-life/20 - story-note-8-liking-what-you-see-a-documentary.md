@@ -1,0 +1,6 @@
+# Story Note 8: Liking What You See: A Documentary
+
+Liking What You See: A Documentary
+Psychologists once conducted an experiment where they repeatedly left a fake college application in an airport, supposedly forgotten by a traveler. The answers on the application were always the same, but sometimes they changed the photo of the fictitious applicant. It turned out people were more likely to mail in the application if the applicant was attractive. This is perhaps not surprising, but it illustrates just how thoroughly we're influenced by appearances; we favor attractive people even in a situation where we'll never meet them.
+Yet any discussion of beauty's advantages is usually accompanied by a mention of the burden of beauty. I don't doubt that beauty has its drawbacks, but so does everything else. Why do people seem more sympathetic to the idea of burdensome beauty than to, say, the idea of burdensome wealth? It's because beauty is working its magic again: even in a discussion of its drawbacks, beauty is providing its possessors with an advantage.
+I expect physical beauty will be around for as long as we have bodies and eyes. But if calliagnosia ever becomes available, I for one will give it a try.

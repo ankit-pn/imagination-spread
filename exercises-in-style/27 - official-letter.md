@@ -1,0 +1,8 @@
+# Official letter
+
+## ![Images](images/img027.jpg)**_fficial letter_**
+I beg to advise you of the following facts of which I happened to be the equally impartial and horrified witness.
+Today, at roughly twelve noon, I was present on the platform of a bus which was proceeding up the rue de Courcelles in the direction of the Place Champerret. The aforementioned bus was fully laden - more than fully laden, I might even ventureto say, since the conductor had accepted an overload of several candidates, without valid reason and actuated by an exaggerated kindness of heart which caused him to exceed the regulations and which, consequently, bordered on indulgence. At each stopping place the perambulations of the outgoing and incoming passengers did not fail to provoke a certain disturbance which incited one of these passengers to protest, though not without timidity. I should mention that he went and sat down as and when this eventuality became possible.
+I will append to this short account this addendum: I had occasion to observe this passenger some time subsequently in the company of an individual whom I was unable to identify. The conversation which they were exchanging with some animation seemed to have a bearing on questions of an aesthetic nature.
+In view of these circumstances, I would request you to be so kind, Sir, as to intimate to me the inference which I should draw from these facts and the attitude which you would then deem appropriate that I adopt in re the conduct of my subsequent mode of life.
+Anticipating the favour of your reply, believe me to be, Sir, your very obedient servant at least.

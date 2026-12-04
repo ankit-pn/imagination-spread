@@ -1,0 +1,6 @@
+# Epigraph
+
+The object isn’t to make art,
+it’s to be in that wonderful state
+which makes art inevitable.
+Robert Henri
